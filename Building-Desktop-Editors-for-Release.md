@@ -117,3 +117,6 @@ References for Mac Signing and Notarization (Genuinely, without these resources 
 2. [Samuel Meuli - "Packaging and Publishing your Electron App"](https://samuelmeuli.com/blog/2019-04-07-packaging-and-publishing-an-electron-app/)
 3. [Davide Barranca - "Notarizing Installers for MacOS Catalina"](https://www.davidebarranca.com/2019/04/notarizing-installers-for-macos-catalina/)
 
+References for bundling the app (This mentions electron-packager, although we use electron-builder, much of the set up crosses over.)
+4. [Christian Sepulveda - "Bundling an Electron Application with create-react-app](https://www.freecodecamp.org/news/building-an-electron-application-with-create-react-app-97945861647c/)
+
