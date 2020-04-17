@@ -119,5 +119,5 @@ References for Mac Signing and Notarization (Genuinely, without these resources 
 
 References for bundling the app (This mentions electron-packager, although we use electron-builder, much of the set up crosses over.)
 
-4. [Christian Sepulveda - "Bundling an Electron Application with create-react-app](https://www.freecodecamp.org/news/building-an-electron-application-with-create-react-app-97945861647c/)
+4. [Christian Sepulveda - "Bundling an Electron Application with create-react-app"](https://www.freecodecamp.org/news/building-an-electron-application-with-create-react-app-97945861647c/)
 
