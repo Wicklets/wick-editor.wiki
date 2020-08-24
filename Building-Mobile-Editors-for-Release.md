@@ -14,7 +14,7 @@ This guide assumes you have all required packages/repositories installed using t
 
 To bundle our mobile apps, Wick Editor uses (Apache Cordova)[https://cordova.apache.org/] an awesome FOSS tool for packaging web apps into cross platform mobile applications.
 
-We've created a separate repository that contains all of the necessary files, and build scripts, to package the apps at. (https://github.com/Wicklets/wick-editor-phonegap)[https://github.com/Wicklets/wick-editor-phonegap]. Download this repo.
+We've created a separate repository that contains all of the necessary files, and build scripts, to package the apps at. [https://github.com/Wicklets/wick-editor-phonegap](https://github.com/Wicklets/wick-editor-phonegap). Download this repo.
 
 You'll also need a few scripts to update things like app icons and splash screens.
 
