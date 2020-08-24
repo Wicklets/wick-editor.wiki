@@ -5,10 +5,10 @@
 ## Folder Structure
 This guide assumes you have all required packages/repositories installed using the following directory structure.
 
-| - WickEditorStuff
-| - | - wick-editor
-| - | - wick-editor-phonegap
-| - | - Wicklets/cordova-icon
+> WickEditorStuff
+> > - wick-editor 
+> > - wick-editor-phonegap
+> > - Wicklets/cordova-icon
 
 ## Requirements
 
