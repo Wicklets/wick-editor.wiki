@@ -48,7 +48,7 @@ Run `npm install` and then repeat steps 2.1 and 2.2. If the failure persists, co
 
 ### Part 3. Testing Installers and Apps:
 
-**3.1)** The EXE and .dmg should be done! With a properly installed Code Signing Certifactes, you should have to do nothing else. 
+**3.1)** The EXE and .dmg should be done! With a properly installed Code Signing Certificates, you should have to do nothing else. 
 
 **3.2)** The .pkg installer on the other hand will not be signed and notarized (Yes, the app inside the pkg is signed and notarized. If anyone know how to automate this process, please drop us a line!) Test this by uploading the .pkg to a service like Google Drive, then downloading and attempting to run the installer. You should receive a notice that says it is from an unidentified developer. 
 
