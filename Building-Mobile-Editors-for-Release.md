@@ -58,6 +58,31 @@ This script will look for files named icon.png (1024x1024px) and splash.png (204
 ##### prepare-app 
 This script alters the index.html files and prepares the mobile app to run some additional code taking care of things like the file system, font loading, and local cors requirements (among other things).
 
+### Releasing on iOS
+
+#### XCode
+
+Now that you've built and prepared the app, we need to head to XCode to complete the archiving process. Open XCode and the workspace `WickEditor.xcodeproj`. This should be located in **wick-editor-phonegap/platforms/ios/**
+
+##### Testing On Device
+
+From here you can test on device or in a virtual simulator by selecting the build option and playbutton in the top left. 
+
+##### Updating the Permissions Text
+
+Next, ensure that all of the permissions are set. This will be in the "Info" section of the plist.
+
+**Privacy - Photo Library Usage** : "This is used to allow us to upload images and videos to your animations."
+
+##### Updating Build and Version Numbers
+
+Next, Ensure the Build and version numbers are appropriate. You can find these in the "General" section of the plist.
+
+##### Uploading to the app store
+
+Next, select Product > Archive from the menu and then select Distribute App > App Store Connect > Upload from the pop up modals. Follow the steps, and you should be done!
+
+
 ## Common Errors:
 
 1. "Conflicting Provisioning Profiles" (iOS)
